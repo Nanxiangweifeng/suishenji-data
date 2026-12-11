@@ -3,9 +3,15 @@
   "major": "计算机科学与技术",
   "klass": "mxivqrlh",
   "count": 2,
-  "courses": [],
-  "electives": [],
-  "ready": false,
+  "courses": [
+    {
+      "name": "高数"
+    }
+  ],
+  "electives": [
+    "选修X"
+  ],
+  "ready": true,
   "createdAt": 1796987143554,
-  "updatedAt": 1796987145181
+  "updatedAt": 1796987147162
 }
